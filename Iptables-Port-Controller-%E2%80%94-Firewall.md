@@ -358,10 +358,6 @@ ipc version                 # Versi
 - Default: `tcp`
 - Contoh: `ipc enable 53 4 udp` (UDP), `ipc enable 22 both both` (TCP+UDP)
 
-## Lisensi
-
-Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
-
 ## Credits
 
 - **Inspiration**: iptables, ufw, firewalld
